@@ -1,0 +1,23 @@
+{
+  "skill_name": "weekly-knowledge-digest",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我存一下这几个东西：\n1. https://www.example.com/ai-agents-guide \n2. 今天开会学到：微服务拆分要按业务领域而不是技术层分\n3. ~/Documents/reading/distributed-systems.pdf",
+      "expected_output": "创建或更新 inbox.json，添加3条素材（1个web_link、1个note、1个file），给出简短确认",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "整理一下这周收集的东西，用 Obsidian 格式输出",
+      "expected_output": "读取 inbox.json，处理所有素材，按主题分类，生成 Obsidian 格式的 .md 文件到 digest 目录，包含双向链接和标签",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "收集箱里有什么",
+      "expected_output": "读取 inbox.json 并展示当前收集的素材列表和数量统计",
+      "files": []
+    }
+  ]
+}
